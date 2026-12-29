@@ -15,11 +15,9 @@ class OpenPdfExampleApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       home: Scaffold(
         body: SafeArea(
-          child: OpenPdfViewer.network(
-            Uri.parse(
-              'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf',
-            ),
-            title: const Text('Sample PDF'),
+          child: OpenPdfViewer.asset(
+            'assets/sample_guide.pdf',
+            title: const Text('Sample Guide'),
           ),
         ),
       ),

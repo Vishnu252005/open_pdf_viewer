@@ -105,6 +105,15 @@ class OpenPdfController extends ChangeNotifier {
     await _pdfController.zoomDown();
   }
 
+  /// Resets the zoom level back to fit the current page width.
+  Future<void> resetZoom() async {
+    if (!_pdfController.isReady) return;
+    await _pdfController.goToPage(
+      pageNumber: currentPage,
+      anchor: PdfPageAnchor.top,
+    );
+  }
+
   /// Cycles through light -> dark -> sepia reading modes.
   void cycleReadingMode() {
     final values = OpenPdfReadingMode.values;

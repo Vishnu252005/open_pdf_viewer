@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../open_pdf_controller.dart';
+import '../open_pdf_strings.dart';
 import '../open_pdf_theme.dart';
 
 /// Collapsible in-document text search bar with match counter and navigation.
@@ -9,10 +10,12 @@ class OpenPdfSearchBar extends StatefulWidget {
     super.key,
     required this.controller,
     required this.theme,
+    this.strings = const OpenPdfStrings(),
   });
 
   final OpenPdfController controller;
   final OpenPdfThemeData theme;
+  final OpenPdfStrings strings;
 
   @override
   State<OpenPdfSearchBar> createState() => _OpenPdfSearchBarState();
@@ -31,11 +34,12 @@ class _OpenPdfSearchBarState extends State<OpenPdfSearchBar> {
   Widget build(BuildContext context) {
     final theme = widget.theme;
     final ctrl = widget.controller;
+    final strings = widget.strings;
     final countLabel = ctrl.matchCount > 0
         ? '${ctrl.activeMatchNumber} / ${ctrl.matchCount}'
         : _inputController.text.trim().isEmpty
             ? ''
-            : '0 matches';
+            : strings.noMatchesLabel;
 
     return Container(
       height: 46,
@@ -69,7 +73,7 @@ class _OpenPdfSearchBarState extends State<OpenPdfSearchBar> {
                       decoration: InputDecoration(
                         isDense: true,
                         border: InputBorder.none,
-                        hintText: 'Find in document...',
+                        hintText: strings.searchPlaceholder,
                         hintStyle: TextStyle(fontSize: 13, color: theme.mutedColor),
                       ),
                       onChanged: (value) {
@@ -95,21 +99,21 @@ class _OpenPdfSearchBarState extends State<OpenPdfSearchBar> {
           const SizedBox(width: 6),
           _SearchIconButton(
             icon: Icons.keyboard_arrow_up,
-            tooltip: 'Previous match',
+            tooltip: strings.previousMatchTooltip,
             theme: theme,
             onPressed: ctrl.matchCount > 0 ? ctrl.previousMatch : null,
           ),
           const SizedBox(width: 4),
           _SearchIconButton(
             icon: Icons.keyboard_arrow_down,
-            tooltip: 'Next match',
+            tooltip: strings.nextMatchTooltip,
             theme: theme,
             onPressed: ctrl.matchCount > 0 ? ctrl.nextMatch : null,
           ),
           const SizedBox(width: 4),
           _SearchIconButton(
             icon: Icons.close,
-            tooltip: 'Close search',
+            tooltip: strings.closeSearchTooltip,
             theme: theme,
             onPressed: () {
               _inputController.clear();

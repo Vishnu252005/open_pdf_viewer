@@ -1,0 +1,140 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R] /Count 4 >>
+endobj
+4 0 obj
+<< /Length 1242 >>
+stream
+0.10 0.10 0.12 rg
+BT /F2 20 Tf 56 760 Td (Open PDF Viewer - Sample Guide) Tj ET
+0.44 0.44 0.48 rg
+BT /F1 11 Tf 56 736 Td (Page 1 of 4  |  Getting Started) Tj ET
+0.85 0.85 0.88 RG 0.75 w 56 720 m 556 720 l S
+0.15 0.15 0.17 rg
+BT /F1 12 Tf 56 688 Td (Welcome to Open PDF Viewer, an MIT-licensed drop-in PDF reader UI) Tj ET
+BT /F1 12 Tf 56 666 Td (built on top of pdfrx for Android, iOS, Web, macOS, Windows, and Linux.) Tj ET
+BT /F1 12 Tf 56 622 Td (Key features in v0.1.0:) Tj ET
+BT /F1 12 Tf 56 600 Td (- Clean rectangular toolbar with zero pill or oval buttons) Tj ET
+BT /F1 12 Tf 56 578 Td (- Smooth scrolling and zoom across multi-page documents) Tj ET
+BT /F1 12 Tf 56 556 Td (- Inline text search with match counter and next/previous jumping) Tj ET
+BT /F1 12 Tf 56 534 Td (- Light, Dark \(charcoal\), and Sepia reading modes) Tj ET
+BT /F1 12 Tf 56 512 Td (- Subtle bottom reading progress bar) Tj ET
+BT /F1 12 Tf 56 468 Td (Try searching for the word: flutter, search, theme, or roadmap.) Tj ET
+BT /F1 12 Tf 56 446 Td (Scroll down or tap the right arrow in the toolbar to go to page 2.) Tj ET
+0.85 0.85 0.88 RG 0.75 w 56 64 m 556 64 l S
+0.44 0.44 0.48 rg
+BT /F1 10 Tf 56 46 Td (open_pdf_viewer - MIT Licensed Flutter PDF Reader UI) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 1179 >>
+stream
+0.10 0.10 0.12 rg
+BT /F2 20 Tf 56 760 Td (Page 2: Navigation & Zoom Controls) Tj ET
+0.44 0.44 0.48 rg
+BT /F1 11 Tf 56 736 Td (Page 2 of 4  |  Reader Controls) Tj ET
+0.85 0.85 0.88 RG 0.75 w 56 720 m 556 720 l S
+0.15 0.15 0.17 rg
+BT /F1 12 Tf 56 688 Td (This second page lets you test page transitions, the page counter,) Tj ET
+BT /F1 12 Tf 56 666 Td (and the bottom reading progress bar \(now at 50 percent\).) Tj ET
+BT /F1 12 Tf 56 622 Td (Things to test on this page:) Tj ET
+BT /F1 12 Tf 56 600 Td (- Tap the previous and next chevron buttons in the top toolbar) Tj ET
+BT /F1 12 Tf 56 578 Td (- Pinch to zoom in and out smoothly using PDFium rendering) Tj ET
+BT /F1 12 Tf 56 556 Td (- On tablets or desktop widths, use the + and - zoom buttons) Tj ET
+BT /F1 12 Tf 56 534 Td (- Rotate or resize the window to verify the responsive layout) Tj ET
+BT /F1 12 Tf 56 490 Td (Searchable keyword check: navigation, progress, zoom, flutter.) Tj ET
+BT /F1 12 Tf 56 468 Td (Open PDF Viewer keeps every control accessible and uncluttered.) Tj ET
+0.85 0.85 0.88 RG 0.75 w 56 64 m 556 64 l S
+0.44 0.44 0.48 rg
+BT /F1 10 Tf 56 46 Td (open_pdf_viewer - MIT Licensed Flutter PDF Reader UI) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 1132 >>
+stream
+0.10 0.10 0.12 rg
+BT /F2 20 Tf 56 760 Td (Page 3: Reading Modes & Theming) Tj ET
+0.44 0.44 0.48 rg
+BT /F1 11 Tf 56 736 Td (Page 3 of 4  |  Visual Customization) Tj ET
+0.85 0.85 0.88 RG 0.75 w 56 720 m 556 720 l S
+0.15 0.15 0.17 rg
+BT /F1 12 Tf 56 688 Td (Tap the sun / moon / book icon in the toolbar to cycle reading modes:) Tj ET
+BT /F1 12 Tf 56 644 Td (1. Light mode: Crisp white surface with subtle hairline borders.) Tj ET
+BT /F1 12 Tf 56 622 Td (2. Dark mode: Soft charcoal background \(#18191A\) with inverted) Tj ET
+BT /F1 12 Tf 56 600 Td (   document colors so long PDF sessions stay easy on your eyes.) Tj ET
+BT /F1 12 Tf 56 578 Td (3. Sepia mode: Warm muted paper tone ideal for articles and ebooks.) Tj ET
+BT /F1 12 Tf 56 534 Td (Apps can override every token with OpenPdfThemeData and pass a) Tj ET
+BT /F1 12 Tf 56 512 Td (custom themeBuilder function directly to OpenPdfViewer.) Tj ET
+BT /F1 12 Tf 56 468 Td (Searchable keyword check: theme, sepia, charcoal, search.) Tj ET
+0.85 0.85 0.88 RG 0.75 w 56 64 m 556 64 l S
+0.44 0.44 0.48 rg
+BT /F1 10 Tf 56 46 Td (open_pdf_viewer - MIT Licensed Flutter PDF Reader UI) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 1304 >>
+stream
+0.10 0.10 0.12 rg
+BT /F2 20 Tf 56 760 Td (Page 4: Open Source Roadmap) Tj ET
+0.44 0.44 0.48 rg
+BT /F1 11 Tf 56 736 Td (Page 4 of 4  |  Contributing) Tj ET
+0.85 0.85 0.88 RG 0.75 w 56 720 m 556 720 l S
+0.15 0.15 0.17 rg
+BT /F1 12 Tf 56 688 Td (Open PDF Viewer is 100 percent MIT-licensed and built for the) Tj ET
+BT /F1 12 Tf 56 666 Td (Flutter community as a free alternative to commercial PDF UI kits.) Tj ET
+BT /F1 12 Tf 56 622 Td (Upcoming contributor-friendly milestones:) Tj ET
+BT /F1 12 Tf 56 600 Td (- Editable page jump input inside the top toolbar) Tj ET
+BT /F1 12 Tf 56 578 Td (- Thumbnail sidebar and horizontal bottom strip) Tj ET
+BT /F1 12 Tf 56 556 Td (- Outline and table of contents navigation drawer) Tj ET
+BT /F1 12 Tf 56 534 Td (- Password prompt dialog for encrypted PDF files) Tj ET
+BT /F1 12 Tf 56 512 Td (- Desktop and Web keyboard shortcuts \(Ctrl+F, arrows, +/-\)) Tj ET
+BT /F1 12 Tf 56 490 Td (- Localization strings via OpenPdfStrings) Tj ET
+BT /F1 12 Tf 56 446 Td (Searchable keyword check: roadmap, flutter, contributor, MIT.) Tj ET
+BT /F1 12 Tf 56 424 Td (You reached the end of the 4-page sample document \(100 percent\).) Tj ET
+0.85 0.85 0.88 RG 0.75 w 56 64 m 556 64 l S
+0.44 0.44 0.48 rg
+BT /F1 10 Tf 56 46 Td (open_pdf_viewer - MIT Licensed Flutter PDF Reader UI) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000160 00000 n 
+0000000236 00000 n 
+0000001530 00000 n 
+0000001666 00000 n 
+0000002897 00000 n 
+0000003033 00000 n 
+0000004217 00000 n 
+0000004353 00000 n 
+0000005710 00000 n 
+0000005848 00000 n 
+trailer
+<< /Size 13 /Root 12 0 R >>
+startxref
+5898
+%%EOF

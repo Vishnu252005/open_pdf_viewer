@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../open_pdf_strings.dart';
 import '../open_pdf_theme.dart';
 
 /// Default loading view displayed while a PDF document is opening.
@@ -7,10 +8,12 @@ class OpenPdfLoadingView extends StatelessWidget {
   const OpenPdfLoadingView({
     super.key,
     required this.theme,
+    this.strings = const OpenPdfStrings(),
     this.progress,
   });
 
   final OpenPdfThemeData theme;
+  final OpenPdfStrings strings;
   final double? progress;
 
   @override
@@ -40,8 +43,8 @@ class OpenPdfLoadingView extends StatelessWidget {
               const SizedBox(width: 12),
               Text(
                 progress != null
-                    ? 'Loading PDF ${(progress! * 100).round()}%'
-                    : 'Loading PDF...',
+                    ? strings.loadingProgress((progress! * 100).round())
+                    : strings.loadingLabel,
                 style: TextStyle(
                   fontSize: 13,
                   fontWeight: FontWeight.w500,
@@ -62,11 +65,13 @@ class OpenPdfErrorView extends StatelessWidget {
     super.key,
     required this.theme,
     required this.error,
+    this.strings = const OpenPdfStrings(),
     this.onRetry,
   });
 
   final OpenPdfThemeData theme;
   final Object error;
+  final OpenPdfStrings strings;
   final VoidCallback? onRetry;
 
   @override
@@ -89,7 +94,7 @@ class OpenPdfErrorView extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'Unable to open PDF',
+                  strings.errorTitle,
                   style: TextStyle(
                     fontSize: 15,
                     fontWeight: FontWeight.w600,
@@ -118,7 +123,7 @@ class OpenPdfErrorView extends StatelessWidget {
                           borderRadius: BorderRadius.circular(theme.controlRadius),
                         ),
                       ),
-                      child: const Text('Try again'),
+                      child: Text(strings.retryLabel),
                     ),
                   ),
                 ],

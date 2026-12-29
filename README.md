@@ -63,16 +63,18 @@ lib/
 ## Roadmap
 
 - [x] Drop-in reader widget (`asset`, `file`, `network`, `memory`)
-- [x] Responsive top toolbar (prev/next page, page count, zoom, reading mode, search)
+- [x] Responsive top toolbar (prev/next page, tap-to-jump page dialog, zoom + reset, reading mode, search)
 - [x] Inline text search bar with match counter and prev/next navigation
-- [x] Light, dark (charcoal), and sepia reading modes
+- [x] Light, dark (charcoal), and sepia reading modes (instant toggle, zero reload)
+- [x] Interactive right-edge page scroll thumb
+- [x] Desktop & Web keyboard shortcuts (`Ctrl/Cmd+F`, `Esc`, arrows, `PageUp`/`PageDown`, `+`/`-`)
+- [x] Customizable UI labels (`OpenPdfStrings`) for localization
 - [x] Loading progress and retryable error views
-- [ ] Editable page jump input in the toolbar
 - [ ] Thumbnail sidebar / bottom strip
 - [ ] Outline / table of contents drawer
 - [ ] Password-protected PDF prompt dialog
-- [ ] Desktop & Web keyboard shortcuts (`Ctrl+F`, arrows, `+` / `-`)
-- [ ] Localization strings (ARB / custom labels)
+- [ ] Case-sensitive search toggle & input debounce
+- [ ] Page rotation control (90°)
 - [ ] Annotation & highlight overlay
 
 ## Contributing
