@@ -1,0 +1,29 @@
+name: open_pdf_viewer
+description: "MIT-licensed, drop-in PDF reader UI built on top of pdfrx with toolbar, search, reading modes, and responsive layout."
+version: 0.1.0
+homepage: https://github.com/Vishnu252005/open_pdf_viewer
+repository: https://github.com/Vishnu252005/open_pdf_viewer
+issue_tracker: https://github.com/Vishnu252005/open_pdf_viewer/issues
+
+topics:
+  - pdf
+  - pdf-viewer
+  - pdfrx
+  - document-viewer
+  - ui
+
+environment:
+  sdk: ^3.11.4
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  pdfrx: ^2.4.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
