@@ -14,7 +14,7 @@ flutter test
 
 ## Making a Pull Request
 
-1. Pick an open issue (check `good first issue` or `docs/good-first-issues.md`).
+1. Pick an open issue (check `good first issue` or `doc/good-first-issues.md`).
 2. Create a short, descriptive branch (e.g. `feat/page-jump-input` or `fix/search-clear-focus`).
 3. Keep PRs focused on one logical change.
 4. Add or update unit/widget tests under `test/`.

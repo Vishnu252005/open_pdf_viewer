@@ -80,7 +80,7 @@ lib/
 ## Contributing
 
 Contributions of all sizes are welcome — bug fixes, new widgets, docs, tests, and translations.
-Check out [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`docs/good-first-issues.md`](docs/good-first-issues.md) for beginner-friendly tasks with exact file pointers.
+Check out [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`doc/good-first-issues.md`](doc/good-first-issues.md) for beginner-friendly tasks with exact file pointers.
 
 ## License
 
