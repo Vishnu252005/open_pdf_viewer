@@ -28,6 +28,17 @@ flutter test
 - Support `light`, `dark`, and `sepia` reading modes via `OpenPdfThemeData`.
 - Avoid adding heavy dependencies unless clearly necessary.
 
+## AI-Assisted Contributions
+
+AI-assisted PRs (Claude Code, Cursor, GitHub Copilot, OpenCode, Codex, Gemini, etc.) are welcome here!
+
+To help your PR get merged quickly:
+- Read [`AGENTS.md`](AGENTS.md) first (it maps the repo, design rules, and test commands for your assistant).
+- Keep the change scoped to a single issue or small improvement.
+- Run `flutter analyze --no-fatal-infos` and `flutter test` locally.
+- Review the full diff yourself before opening the PR.
+- Add a one-line note in the PR description mentioning which AI tool you used.
+
 ## Need Help?
 
 Open an issue or comment on the task you'd like to work on — we aim to respond within 24 hours.

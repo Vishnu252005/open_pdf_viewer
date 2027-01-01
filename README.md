@@ -1,5 +1,12 @@
 # Open PDF Viewer
 
+[![pub package](https://img.shields.io/pub/v/open_pdf_viewer.svg)](https://pub.dev/packages/open_pdf_viewer)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/Vishnu252005/open_pdf_viewer/actions/workflows/ci.yml/badge.svg)](https://github.com/Vishnu252005/open_pdf_viewer/actions/workflows/ci.yml)
+[![GitHub stars](https://img.shields.io/github/stars/Vishnu252005/open_pdf_viewer?style=social)](https://github.com/Vishnu252005/open_pdf_viewer/stargazers)
+[![Good First Issues](https://img.shields.io/github/issues/Vishnu252005/open_pdf_viewer/good%20first%20issue?color=2ea44f&label=good%20first%20issues)](https://github.com/Vishnu252005/open_pdf_viewer/issues?q=is%3Aopen+label%3A%22good+first+issue%22)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
 An MIT-licensed, drop-in PDF reader UI kit for Flutter built on top of [`pdfrx`](https://pub.dev/packages/pdfrx).
 
 `pdfrx` gives Flutter developers a fast, cross-platform PDFium engine. `open_pdf_viewer` layers a clean, ready-to-ship reader interface on top — toolbar, page navigation, zoom controls, inline text search, light/dark/sepia reading modes, loading/error views, and a reading progress bar — with **no commercial license restrictions**.
@@ -77,10 +84,21 @@ lib/
 - [ ] Page rotation control (90°)
 - [ ] Annotation & highlight overlay
 
-## Contributing
+## Contributing (Beginner & AI-Friendly)
 
-Contributions of all sizes are welcome — bug fixes, new widgets, docs, tests, and translations.
-Check out [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`doc/good-first-issues.md`](doc/good-first-issues.md) for beginner-friendly tasks with exact file pointers.
+Looking for a beginner-friendly, real-world open-source Flutter repo to make your first PR — manually or with AI tools like **Claude Code**, **Cursor**, **GitHub Copilot**, **Codex**, **OpenCode**, or **Gemini**? You're welcome here.
+
+1. **Star the repo** if you find it useful or want to bookmark it for later.
+2. **Pick a `good first issue`** below (or browse [all open issues](https://github.com/Vishnu252005/open_pdf_viewer/issues?q=is%3Aopen+label%3A%22good+first+issue%22)):
+   - [#1](https://github.com/Vishnu252005/open_pdf_viewer/issues/1) — Case-sensitive (`Aa`) toggle button in `OpenPdfSearchBar`
+   - [#2](https://github.com/Vishnu252005/open_pdf_viewer/issues/2) — Debounce search input in `OpenPdfSearchBar`
+   - [#3](https://github.com/Vishnu252005/open_pdf_viewer/issues/3) — Password prompt dialog for encrypted PDFs
+   - [#4](https://github.com/Vishnu252005/open_pdf_viewer/issues/4) — 90° page rotation control
+   - [#5](https://github.com/Vishnu252005/open_pdf_viewer/issues/5) — Thumbnail strip / sidebar for quick page previews
+   - [#6](https://github.com/Vishnu252005/open_pdf_viewer/issues/6) — Outline / table of contents drawer
+   - [#7](https://github.com/Vishnu252005/open_pdf_viewer/issues/7) — Widget tests for `OpenPdfSearchBar` and `OpenPdfProgressBar`
+3. **Open the repo with your AI assistant** — [`AGENTS.md`](AGENTS.md) and [`CLAUDE.md`](CLAUDE.md) give instant context on architecture, design guidelines, and test commands.
+4. **Verify & send your PR** — run `flutter analyze --no-fatal-infos` and `flutter test`, review your diff, disclose any AI tool used, and check [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`doc/good-first-issues.md`](doc/good-first-issues.md).
 
 ## License
 
