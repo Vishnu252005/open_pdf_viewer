@@ -97,7 +97,7 @@ Looking for a beginner-friendly, real-world open-source Flutter repo to make you
    - [#5](https://github.com/Vishnu252005/open_pdf_viewer/issues/5) — Thumbnail strip / sidebar for quick page previews
    - [#6](https://github.com/Vishnu252005/open_pdf_viewer/issues/6) — Outline / table of contents drawer
    - [#7](https://github.com/Vishnu252005/open_pdf_viewer/issues/7) — Widget tests for `OpenPdfSearchBar` and `OpenPdfProgressBar`
-3. **Open the repo with your AI assistant** — [`AGENTS.md`](AGENTS.md) and [`CLAUDE.md`](CLAUDE.md) give instant context on architecture, design guidelines, and test commands.
+3. **Open the repo with your AI assistant** — [`AGENTS.md`](AGENTS.md), [`CLAUDE.md`](CLAUDE.md), [`GEMINI.md`](GEMINI.md) (Antigravity / Gemini CLI), and the copy-paste **[`AI_CONTRIBUTING.md`](AI_CONTRIBUTING.md)** guide let anyone find an issue, fix it, run tests, and open a PR fast.
 4. **Verify & send your PR** — run `flutter analyze --no-fatal-infos` and `flutter test`, review your diff, disclose any AI tool used, and check [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`doc/good-first-issues.md`](doc/good-first-issues.md).
 
 ## License

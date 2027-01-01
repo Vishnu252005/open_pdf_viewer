@@ -18,6 +18,7 @@ Instructions for AI coding assistants (Claude Code, OpenCode, Codex, Cursor, Git
   - `lib/src/widgets/open_pdf_state_views.dart` — loading and retryable error views
 - Tests: `test/`
 - Good first issues guide: `doc/good-first-issues.md`
+- Step-by-step AI PR guide: `AI_CONTRIBUTING.md`
 
 ## Setup & verification commands
 
